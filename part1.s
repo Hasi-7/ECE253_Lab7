@@ -1,5 +1,5 @@
 # Program that counts consecutive 1’s.
-.globl _start # Remember to change to .global
+.global _start # Remember to change to .global
 .text
 
 _start:
@@ -36,7 +36,7 @@ ONESCOUNT:
 ENDLOOP2:
     jr ra
 
-.globl LIST # Remember to change to .global
+.global LIST # Remember to change to .global
 .data
 LIST:
 .word 0x103fe00f, 0x1423, 0xceffd, 0x1, 0x3452, 0x8, 0x11, 0xec3b049f,0x4, 0x14, 0x21, -1

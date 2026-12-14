@@ -1,4 +1,4 @@
-.globl _start #* Remember to change to .global
+.global _start #* Remember to change to .global
 .text
 
 _start:
@@ -49,7 +49,7 @@ ENDSWAP:
     li a0, 0 #* Return a0 with 0 to say no swap
     jr ra
 
-.globl LIST #* Remember to change to .global
+.global LIST #* Remember to change to .global
 .data
 LIST:
 .word 10, 1400, 45, 23, 5, 3, 8, 17, 4, 20, 33
